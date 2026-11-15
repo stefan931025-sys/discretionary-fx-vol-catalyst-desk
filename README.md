@@ -20,7 +20,7 @@ This framework bridges quantitative volatility forecasting with human discretion
 
 ### 1. Implied Volatility Mispricing Spread
 
-$$\Delta \text{IV}_t = \sigma_{t,\text{forecast}} - \sigma_{t,\text{market}}$$
+$$\Delta \text{IV}_t = \sigma_{t, \text{forecast}} - \sigma_{t, \text{market}}$$
 
 ### 2. Catalyst-Adjusted Conviction Score
 
@@ -34,15 +34,15 @@ Where $w_{\text{macro}}$ scales down positioning density ahead of high-impact ce
 
 ```text
 discretionary-fx-vol-catalyst-desk/
-├── .devcontainer/     # Devcontainer configuration for Codespaces
+├── .devcontainer/             # Devcontainer configuration for Codespaces[span_1](start_span)[span_1](end_span)
 ├── .github/
 │   └── workflows/
-│       └── ci.yml     # GitHub Actions automated test workflow
+│       └── ci.yml             # GitHub Actions automated test workflow[span_2](start_span)[span_2](end_span)
 ├── core/
-│   └── discretionary_macro_vol.py # Macro volatility overlay modules
+│   └── discretionary_macro_vol.py # Macro volatility overlay module[span_3](start_span)[span_3](end_span)
 ├── tests/
-│   └── test_macro_vol.py # Automated pytest suite
-├── main.py            # Main execution pipeline script
-├── repo_auditor.py    # Static AST analysis governance tool
-├── requirements.txt   # Python dependencies
-└── README.md          # System documentation
+│   └── test_macro_vol.py      # Automated pytest suite[span_4](start_span)[span_4](end_span)
+├── main.py                    # Main execution pipeline script[span_5](start_span)[span_5](end_span)
+├── repo_auditor.py            # Static AST analysis governance tool[span_6](start_span)[span_6](end_span)
+├── requirements.txt           # Python dependencies[span_7](start_span)[span_7](end_span)
+└── README.md                  # System documentation[span_8](start_span)[span_8](end_span)
